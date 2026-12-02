@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minimal Cafe</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div class="logo">M<span>.</span> CAFE</div>
+
+    <div class="status">
+        <span class="status-dot"></span>
+        FRESHLY PREPARED
+    </div>
+
+</header>
+
+
+<main class="layout">
+
+    <section class="menu-section">
+
+        <div class="intro">
+
+            <p class="eyebrow">WELCOME TO MINIMAL CAFE</p>
+
+            <h1>Your daily<br>coffee ritual.</h1>
+
+            <p class="subtitle">
+                Simple ingredients. Thoughtful preparation.
+                Made just for you.
+            </p>
+
+        </div>
+
+
+        <div class="menu-heading">
+
+            <span>OUR MENU</span>
+            <span>04 ITEMS</span>
+
+        </div>
+
+
+        <div id="menu-list" class="menu-list"></div>
+
+
+        <footer class="menu-footer">
+
+            <span>CRAFTED WITH CARE</span>
+            <span>EST. 2026</span>
+
+        </footer>
+
+    </section>
+
+
+
+    <section class="display-section">
+
+        <div class="display-top">
+
+            <span>PREPARATION STUDIO</span>
+
+            <span id="drink-number">01 / 04</span>
+
+        </div>
+
+
+        <div class="visual-area">
+
+            <div class="circle circle-one"></div>
+            <div class="circle circle-two"></div>
+
+
+            <!-- Circular progress -->
+
+            <svg class="progress-ring" viewBox="0 0 300 300">
+
+                <circle
+                    class="ring-background"
+                    cx="150"
+                    cy="150"
+                    r="140"
+                />
+
+                <circle
+                    class="ring-progress"
+                    id="ring-progress"
+                    cx="150"
+                    cy="150"
+                    r="140"
+                />
+
+            </svg>
+
+
+            <!-- Cup -->
+
+            <div class="cup-animation">
+
+                <div class="cup-handle"></div>
+
+                <div class="cup-body" id="cup-body">
+
+                    <div class="coffee-liquid" id="liquid"></div>
+
+                    <div class="ice ice-one"></div>
+                    <div class="ice ice-two"></div>
+                    <div class="ice ice-three"></div>
+
+                </div>
+
+                <div class="cup-base"></div>
+
+            </div>
+
+
+            <div class="steam steam-one"></div>
+            <div class="steam steam-two"></div>
+            <div class="steam steam-three"></div>
+
+
+            <div class="drink-symbol" id="drink-symbol">☕</div>
+
+        </div>
+
+
+
+        <div class="drink-information">
+
+            <p class="eyebrow" id="drink-category">
+                CLASSIC COLLECTION
+            </p>
+
+
+            <h2 id="drink-title">Latte</h2>
+
+
+            <p id="drink-description">
+                Smooth espresso blended with silky steamed milk.
+            </p>
+
+
+            <div class="timer-section">
+
+                <div class="timer-label">
+
+                    <span>PREPARATION TIME</span>
+
+                    <span id="timer-status">PREPARING</span>
+
+                </div>
+
+
+                <div class="timer">
+
+                    <span id="time-left">03:00</span>
+
+                    <span class="time-caption">
+                        TIME REMAINING
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="preparation">
+
+                <div class="preparation-label">
+
+                    <span>ORDER PROGRESS</span>
+
+                    <span id="progress-percent">0%</span>
+
+                </div>
+
+
+                <div class="progress-track">
+
+                    <div
+                        class="progress-bar"
+                        id="progress-bar">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="display-footer">
+
+            <span>QUALITY IN EVERY CUP</span>
+
+            <span>MINIMAL CAFE © 2026</span>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
